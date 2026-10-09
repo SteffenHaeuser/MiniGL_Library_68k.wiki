@@ -30,7 +30,6 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Unreal | **Arcziii** | [Download](https://arcziii.itch.io/unreal-68k) | [Video](https://www.youtube.com/watch?v=0aqMB9jg_U0)|
 | Hurrican | **Serkan Dursun** | [Download](https://github.com/Sdursun/Hurrican_Minigl) | [Video](https://www.youtube.com/watch?v=4WfokAfogso) |
 | wipEout | **Arcziii**, based on work by phoboslab and BeWorld | [Download](https://arcziii.itch.io/wipeout) | [Video](https://www.youtube.com/watch?v=x44klNLoxtk) |
-
 | FPSE PlayStation Emulator | **Arcziii** | [Download](https://discord.com/channels/784428461330530305/1232655945453277338/1558134959611584522) | |
 
 ## Running / Announced Ports
