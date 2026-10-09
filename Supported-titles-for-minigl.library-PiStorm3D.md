@@ -36,7 +36,6 @@ The following projects have been reported as running, with releases announced or
 
 | Game / Project | Developer / Port Author | Information |
 |---|---|---|
-| Star Wars Jedi Knight: Dark Forces II | **Steffen Haeuser** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) |
 | Hurricane | **Serkan Dursun** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) |
 | FPSE PlayStation Emulator | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) |
 | GLHexen II | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) |
