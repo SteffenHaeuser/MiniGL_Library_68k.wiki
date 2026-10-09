@@ -28,7 +28,7 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Return to Castle Wolfenstein | **Serkan Dursun** | [Aminet](https://aminet.net/package/game/shoot/RTCW_Pistorm) |
 | Star Wars Jedi Knight II: Jedi Outcast | **Serkan Dursun** | [Release Information](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) |
 | Unreal | **Arcziii** | [Download](https://arcziii.itch.io/unreal-68k) |
-| Hurricane | **Serkan Dursun** |[Download](https://github.com/Sdursun/Hurrican_Minigl) |
+| Hurrican | **Serkan Dursun** |[Download](https://github.com/Sdursun/Hurrican_Minigl) |
 | wipEout | **Arcziii**, based on work by phoboslab and BeWorld | [Download](https://arcziii.itch.io/wipeout) |
 
 ## Running / Announced Ports
