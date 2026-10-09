@@ -23,7 +23,7 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Jazz Jackrabbit 2 (Jazz² Resurrection) | **Arcziii** | [Download](https://arcziii.itch.io/jazzjack-rabbit-2) | [Video](https://youtu.be/1YtRMcZKyX8) |
 | OpenLara (Tomb Raider) | **Arcziii** | [Download]( https://arcziii.itch.io/tomb-raider) | [Video](https://www.youtube.com/watch?v=2uuWBuP1zlE&t=16s)|
 | Quake | **Steffen Haeuser and Dennis Boon** | [Aminet](https://aminet.net/package/game/shoot/MiniGL_Library_Quake1) | |
-| Quake II | **Steffen Haeuser and Dennis Boon** | [Amiga Shop](https://www.amiga-shop.net/Amiga-Software/Amiga-Spiele/Quake-2-fuer-AmigaOS-3-Download-Version::1363.html) | |
+| Quake II | **Steffen Haeuser and Dennis Boon** | [Amiga Shop](https://www.amiga-shop.net/Amiga-Software/Amiga-Spiele/Quake-2-fuer-AmigaOS-3-Download-Version::1363.html) | [Video](https://www.youtube.com/watch?v=bICJ6K2TAUU)|
 | Quake III Arena | **Steffen Haeuser and Dennis Boon** | [Aminet](https://aminet.net/game/shoot/MiniGL_Library_Quake3.lha) | |
 | Return to Castle Wolfenstein | **Serkan Dursun** | [Aminet](https://aminet.net/package/game/shoot/RTCW_Pistorm) |[Video](https://www.youtube.com/watch?v=YvGR5fOyP1M) |
 | Star Wars Jedi Knight II: Jedi Outcast | **Serkan Dursun** | [Download](https://github.com/Sdursun/JediOutcast_Minigl/releases/tag/v1.0-beta1) | [Video](https://www.youtube.com/watch?v=gxT93XFAyik)|
