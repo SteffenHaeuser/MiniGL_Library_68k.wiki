@@ -38,7 +38,7 @@ The following projects have been reported as running, with releases announced or
 | Game / Project | Developer / Port Author | Information | Video/Picture |
 |---|---|---|---|
 | FPSE PlayStation Emulator | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) | |
-| GLHexen II | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) | |
+| GLHexen II | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) | [Video](https://www.youtube.com/watch?v=8O8ekpfQZ54) |
 
 ## Work in Progress
 
