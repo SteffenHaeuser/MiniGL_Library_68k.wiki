@@ -18,7 +18,9 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Game / Engine | Developer / Port Author | Download / Information | Video/Picture |
 |---|---|---|---|
 | Carmageddon | **Arcziii**, with endian fixes by BSzili and audio work by BeWorld | [Download](https://arcziii.itch.io/carmageddon-68k) | [Video](https://www.youtube.com/channel/UC9dLTxf7o4S2eXpG_33dzmA) |
-| Doom 64 (Doom 64 EX+) | **Arcziii** | [Download](https://arcziii.itch.io/doom64) | [Picture] (https://img.itch.zone/aW1hZ2UvNTExMjM3NS8zMDYwNjEwMS5qcGc=/original/IjABHJ.jpg)|
+| Doom 64 (Doom 64 EX+) | **Arcziii** | [Download](https://arcziii.itch.io/doom64) | [Picture]   <img src="https://img.itch.zone/aW1hZ2UvNTExMjM3NS8zMDYwNjEwMS5qcGc=/original/IjABHJ.jpg"
+       alt="PiStorm3D"
+       width="700">()|
 | Heretic II | **Hyperion Entertainment, implemented by Steffen Haeuser** | [Hyperion Entertainment](https://www.hyperion-entertainment.com/) | |
 | Jazz Jackrabbit 2 (Jazz² Resurrection) | **Arcziii** | [Download](https://arcziii.itch.io/jazzjack-rabbit-2) | |
 | OpenLara (Tomb Raider) | **Arcziii** | [Aminet](https://aminet.net/package/game/shoot/openlara) | |
