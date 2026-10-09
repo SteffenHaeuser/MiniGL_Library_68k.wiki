@@ -31,13 +31,14 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Hurrican | **Serkan Dursun** | [Download](https://github.com/Sdursun/Hurrican_Minigl) | [Video](https://www.youtube.com/watch?v=4WfokAfogso) |
 | wipEout | **Arcziii**, based on work by phoboslab and BeWorld | [Download](https://arcziii.itch.io/wipeout) | [Video](https://www.youtube.com/watch?v=x44klNLoxtk) |
 
+| FPSE PlayStation Emulator | **Arcziii** | [Download](https://discord.com/channels/784428461330530305/1232655945453277338/1558134959611584522) | |
+
 ## Running / Announced Ports
 
 The following projects have been reported as running, with releases announced or pending confirmation.
 
 | Game / Project | Developer / Port Author | Information | Video/Picture |
 |---|---|---|---|
-| FPSE PlayStation Emulator | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) | |
 | GLHexen II | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) | [Video](https://www.youtube.com/watch?v=8O8ekpfQZ54) |
 
 ## Work in Progress
