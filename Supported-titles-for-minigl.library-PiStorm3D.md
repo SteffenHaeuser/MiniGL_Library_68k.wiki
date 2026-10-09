@@ -1,0 +1,65 @@
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SteffenHaeuser/MiniGL_Library_68k/main/PiStorm3D.png"
+       alt="PiStorm3D"
+       width="700">
+</p>
+
+# Supported Games
+
+The following games and engines support **PiStorm3D / MiniGL** on AmigaOS 3.x.
+
+This list is based on the [Amiga-News report of 8 October 2026](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) and individual release announcements.
+
+**Note:** Credits identify the developers responsible for the Amiga ports or implementations. Some games require original commercial game data.
+
+## Available Releases
+
+| Game / Engine | Developer / Port Author | Download / Information |
+|---|---|---|
+| Carmageddon | **Arcziii**, with endian fixes by BSzili and audio work by BeWorld | [Download](https://arcziii.itch.io/carmageddon-68k) |
+| Doom 64 (Doom 64 EX+) | **Arcziii** | [Download](https://arcziii.itch.io/doom64) |
+| Heretic II | **Hyperion Entertainment, implemented by Steffen Haeuser** | [Hyperion Entertainment](https://www.hyperion-entertainment.com/) |
+| Jazz Jackrabbit 2 (Jazz² Resurrection) | **Arcziii** | [Download](https://arcziii.itch.io/jazzjack-rabbit-2) |
+| OpenLara (Tomb Raider) | **Arcziii** | [Aminet](https://aminet.net/package/game/shoot/openlara) |
+| Quake | **Steffen Haeuser and Dennis Boon** | [Aminet](https://aminet.net/package/game/shoot/MiniGL_Library_Quake1) |
+| Quake II | **Steffen Haeuser and Dennis Boon** | [Amiga Shop](https://www.amiga-shop.net/Amiga-Software/Amiga-Spiele/Quake-2-fuer-AmigaOS-3-Download-Version::1363.html) |
+| Quake III Arena | **Steffen Haeuser and Dennis Boon** | [Aminet](https://aminet.net/game/shoot/MiniGL_Library_Quake3.lha) |
+| Return to Castle Wolfenstein | **Serkan Dursun** | [Aminet](https://aminet.net/package/game/shoot/RTCW_Pistorm) |
+| Star Wars Jedi Knight II: Jedi Outcast | **Serkan Dursun** | [Release Information](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) |
+| Unreal | **Arcziii** | [Download](https://arcziii.itch.io/unreal-68k) |
+| wipEout | **Arcziii**, based on work by phoboslab and BeWorld | [Download](https://arcziii.itch.io/wipeout) |
+
+## Running / Announced Ports
+
+The following projects have been reported as running, with releases announced or pending confirmation.
+
+| Game / Project | Developer / Port Author | Information |
+|---|---|---|
+| Star Wars Jedi Knight: Dark Forces II | **Steffen Haeuser** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) |
+| Hurricane | **Serkan Dursun** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) |
+| FPSE PlayStation Emulator | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) |
+| GLHexen II | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) |
+
+## Work in Progress
+
+| Project | Developer | Status |
+|---|---|---|
+| Serious Sam | **Steffen Haeuser** | In development |
+
+## MiniGL Downloads
+
+PiStorm3D-compatible games require the appropriate MiniGL library and compatible hardware or emulation.
+
+- [MiniGL Library GitHub Repository](https://github.com/SteffenHaeuser/MiniGL_Library_68k)
+- [MiniGL library on Aminet](https://aminet.net/search?query=minigl.library)
+- [MiniGL packages on Aminet](https://aminet.net/search?query=minigl)
+
+## Sources
+
+- [Amiga-News: 3D-Hardwarebeschleunigung: PiStorm3D, MiniGL Classic, Spiele-Anpassungen (8 October 2026)](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html)
+- Individual game release pages linked above.
+
+---
+
+*Last updated: 9 October 2026.*
