@@ -5,6 +5,12 @@
        width="700">
 </p>
 
+<p align="center">
+  <a href="Home">Home</a> |
+  <a href="Supported-Games">Supported Games</a> |
+  <a href="Videos">Videos</a>
+</p>
+
 # Supported Games
 
 The following games and engines support **PiStorm3D / MiniGL** on AmigaOS 3.x.
@@ -15,9 +21,9 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 
 ## Available Releases
 
-| Game / Engine | Developer / Port Author | Download / Information |
+| Game / Engine | Developer / Port Author | Download / Information | Video |
 |---|---|---|
-| Carmageddon | **Arcziii**, with endian fixes by BSzili and audio work by BeWorld | [Download](https://arcziii.itch.io/carmageddon-68k) |
+| Carmageddon | **Arcziii**, with endian fixes by BSzili and audio work by BeWorld | [Download](https://arcziii.itch.io/carmageddon-68k) | https://www.youtube.com/channel/UC9dLTxf7o4S2eXpG_33dzmA |
 | Doom 64 (Doom 64 EX+) | **Arcziii** | [Download](https://arcziii.itch.io/doom64) |
 | Heretic II | **Hyperion Entertainment, implemented by Steffen Haeuser** | [Hyperion Entertainment](https://www.hyperion-entertainment.com/) |
 | Jazz Jackrabbit 2 (Jazz² Resurrection) | **Arcziii** | [Download](https://arcziii.itch.io/jazzjack-rabbit-2) |
@@ -28,7 +34,7 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Return to Castle Wolfenstein | **Serkan Dursun** | [Aminet](https://aminet.net/package/game/shoot/RTCW_Pistorm) |
 | Star Wars Jedi Knight II: Jedi Outcast | **Serkan Dursun** | [Release Information](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) |
 | Unreal | **Arcziii** | [Download](https://arcziii.itch.io/unreal-68k) |
-| Hurrican | **Serkan Dursun** |[Download](https://github.com/Sdursun/Hurrican_Minigl) |
+| Hurrican | **Serkan Dursun** | [Download](https://github.com/Sdursun/Hurrican_Minigl) |
 | wipEout | **Arcziii**, based on work by phoboslab and BeWorld | [Download](https://arcziii.itch.io/wipeout) |
 
 ## Running / Announced Ports
