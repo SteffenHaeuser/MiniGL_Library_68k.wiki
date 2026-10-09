@@ -20,7 +20,7 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Carmageddon | **Arcziii**, with endian fixes by BSzili and audio work by BeWorld | [Download](https://arcziii.itch.io/carmageddon-68k) | [Video](https://www.youtube.com/channel/UC9dLTxf7o4S2eXpG_33dzmA) |
 | Doom 64 (Doom 64 EX+) | **Arcziii** | [Download](https://arcziii.itch.io/doom64) | [Video](https://www.youtube.com/watch?v=lXm3Stem4RA) |
 | Heretic II | **Hyperion Entertainment, implemented by Steffen Haeuser** | [Hyperion Entertainment](https://www.hyperion-entertainment.com/) | [Video] (https://www.youtube.com/watch?v=lKIRONu-X40)|
-| Jazz Jackrabbit 2 (Jazz² Resurrection) | **Arcziii** | [Download](https://arcziii.itch.io/jazzjack-rabbit-2) | |
+| Jazz Jackrabbit 2 (Jazz² Resurrection) | **Arcziii** | [Download](https://arcziii.itch.io/jazzjack-rabbit-2) | [Video] (https://youtu.be/1YtRMcZKyX8) |
 | OpenLara (Tomb Raider) | **Arcziii** | [Aminet](https://aminet.net/package/game/shoot/openlara) | |
 | Quake | **Steffen Haeuser and Dennis Boon** | [Aminet](https://aminet.net/package/game/shoot/MiniGL_Library_Quake1) | |
 | Quake II | **Steffen Haeuser and Dennis Boon** | [Amiga Shop](https://www.amiga-shop.net/Amiga-Software/Amiga-Spiele/Quake-2-fuer-AmigaOS-3-Download-Version::1363.html) | |
