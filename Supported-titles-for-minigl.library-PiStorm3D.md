@@ -26,9 +26,9 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Quake II | **Steffen Haeuser and Dennis Boon** | [Amiga Shop](https://www.amiga-shop.net/Amiga-Software/Amiga-Spiele/Quake-2-fuer-AmigaOS-3-Download-Version::1363.html) | [Video](https://www.youtube.com/watch?v=bICJ6K2TAUU)|
 | Quake III Arena | **Steffen Haeuser and Dennis Boon** | [Aminet](https://aminet.net/game/shoot/MiniGL_Library_Quake3.lha) | |
 | Return to Castle Wolfenstein | **Serkan Dursun** | [Aminet](https://aminet.net/package/game/shoot/RTCW_Pistorm) |[Video](https://www.youtube.com/watch?v=YvGR5fOyP1M) |
-| Star Wars Jedi Knight II: Jedi Outcast | **Serkan Dursun** | [Download](https://github.com/Sdursun/JediOutcast_Minigl/releases/tag/v1.0-beta1) | [Video](https://www.youtube.com/watch?v=gxT93XFAyik)|
+| Star Wars Jedi Knight II: Jedi Outcast | **Serkan Dursun** | [Download](https://aminet.net/game/shoot/JediOutcast_Minigl.lha) | [Video](https://www.youtube.com/watch?v=gxT93XFAyik)|
 | Unreal | **Arcziii** | [Download](https://arcziii.itch.io/unreal-68k) | [Video](https://www.youtube.com/watch?v=0aqMB9jg_U0)|
-| Hurrican | **Serkan Dursun** | [Download](https://github.com/Sdursun/Hurrican_Minigl) | [Video](https://www.youtube.com/watch?v=4WfokAfogso) |
+| Hurrican | **Serkan Dursun** | [Download](https://aminet.net/game/shoot/Hurrican_Minigl.lha) | [Video](https://www.youtube.com/watch?v=4WfokAfogso) |
 | wipEout | **Arcziii**, based on work by phoboslab and BeWorld | [Download](https://arcziii.itch.io/wipeout) | [Video](https://www.youtube.com/watch?v=x44klNLoxtk) |
 | FPSE PlayStation Emulator | **Arcziii** | [Download](https://discord.com/channels/784428461330530305/1232655945453277338/1558134959611584522) |[Video](https://youtu.be/ofcIa5EvXTc?is=KWY8U6FleU6sBwZp) |
 
