@@ -45,6 +45,8 @@ The following projects have been reported as running, with releases announced or
 | Project | Developer | Status | Video/Picture |
 |---|---|---|---|
 | Serious Sam | **Steffen Haeuser** | In development | |
+| Sin | **Hyperion, implemented by Steffen Haeuser** | In development | |
+| Need for Speed III | **Arcziii** | In development | |
 
 ## MiniGL Downloads
 
