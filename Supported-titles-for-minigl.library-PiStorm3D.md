@@ -50,6 +50,7 @@ The following projects have been reported as running, with releases announced or
 | Need for Speed III | **Arcziii** | In development |[Video](https://www.youtube.com/watch?v=8geolmOQpWY) |
 | Planet of Death (POD) | **Arcziii** | In development |[Video](https://www.youtube.com/watch?v=7nw6DIjlq5g&t=5s) |
 | Vice City | **MaryooshK** | In development ||
+| AmiCura3D (3D Printing Software) | **Kymon Zonias** | In development ||
 
 ## MiniGL Downloads
 
