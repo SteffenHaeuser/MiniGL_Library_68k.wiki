@@ -30,7 +30,7 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Unreal | **Arcziii** | [Download](https://arcziii.itch.io/unreal-68k) | [Video](https://www.youtube.com/watch?v=0aqMB9jg_U0)|
 | Hurrican | **Serkan Dursun** | [Download](https://aminet.net/game/shoot/Hurrican_Minigl.lha) | [Video](https://www.youtube.com/watch?v=4WfokAfogso) |
 | wipEout | **Arcziii**, based on work by phoboslab and BeWorld | [Download](https://arcziii.itch.io/wipeout) | [Video](https://www.youtube.com/watch?v=x44klNLoxtk) |
-| FPSE PlayStation Emulator | **Arcziii** | [Download](https://github.com/arczi84/fpse-minigl-plugin/releases/tag/v0.1) |[Video](https://youtu.be/ofcIa5EvXTc?is=KWY8U6FleU6sBwZp) |
+| FPSE PlayStation Emulator | **Arcziii** | [Download](https://github.com/arczi84/fpse-minigl-plugin/releases/tag/v0.1) |[Video](https://m.youtube.com/watch?v=1PriVjyYBuM&t=103s&pp=2AFnkAIB&ra=m) |
 | Matrix Storm 3D Screen Saver | **Aleksandar Vojnic** | [Download](https://aminet.net/util/blank/MatrixStorm.lha)||
 
 ## Running / Announced Ports
