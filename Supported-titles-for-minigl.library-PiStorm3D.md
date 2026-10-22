@@ -51,7 +51,7 @@ The following projects have been reported as running, with releases announced or
 | Planet of Death (POD) | **Arcziii** | In development |[Video](https://www.youtube.com/watch?v=7nw6DIjlq5g&t=5s) |
 | Vice City | **MaryooshK** | In development |[Video](https://youtu.be/i_kLYvxuXxU)|
 | Another Highend Game | **MaryooshK** | In development ||
-| Pinball Fantasies Encore | **Arcziii** | In development ||
+| Pinball Fantasies Encore | **Arcziii** | In development |[Video](https://youtu.be/3QU1HVSydKM?t=26 )|
 | AmiCura3D (3D Printing Software) | **Kymon Zonias** | In development ||
 
 ## MiniGL Downloads
