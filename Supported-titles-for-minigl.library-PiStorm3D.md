@@ -45,7 +45,7 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Planet of Death (POD) | **Arcziii** | In development |[Video](https://www.youtube.com/watch?v=7nw6DIjlq5g&t=5s) |
 | Vice City | **MaryooshK** | In development |[Video](https://youtu.be/i_kLYvxuXxU)|
 | Another Highend Game | **MaryooshK** | In development ||
-| Doom3 (only ogles2, not MiniGL, so Pi4/QuarkTexNG-only) | **R-Typer** | In development |[Video](youtube.com/watch?v=tmEHHj5Y61s&time_continue=133&source_ve_path=NzY3NTg&embeds_referring_euri=https%3A%2F%2Fdiscord.com%2F)|
+| Doom3 (only ogles2, not MiniGL, so Pi4/QuarkTexNG-only) | **R-Typer** | In development |[Video](https://youtube.com/watch?v=tmEHHj5Y61s&time_continue=133&source_ve_path=NzY3NTg&embeds_referring_euri=https%3A%2F%2Fdiscord.com%2F)|
 | Silent Hill |**Kymon Zonias and Steffen Haeuser**|||
 | AmiCura3D (3D Printing Software) | **Kymon Zonias** | In development ||
 | GLHexen II | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) | [Video](https://www.youtube.com/watch?v=8O8ekpfQZ54) |
