@@ -32,16 +32,8 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | wipEout | **Arcziii**, based on work by phoboslab and BeWorld | [Download](https://arcziii.itch.io/wipeout) | [Video](https://www.youtube.com/watch?v=x44klNLoxtk) |
 | FPSE PlayStation Emulator | **Arcziii** | [Download](https://github.com/arczi84/fpse-minigl-plugin/releases/tag/v0.1) |[Video](https://m.youtube.com/watch?v=1PriVjyYBuM&t=103s&pp=2AFnkAIB&ra=m) |
 | Chasm the Rift |**Tomcio-Paluszek** | [Download](https://tomcio-paluszek.itch.io/amichasm) |[Video](https://youtu.be/vQ8KdPjV6dg)|
-| Silent Hill |**Kymon Zonias and Steffen Haeuser**|||
+| Pinball Fantasies Encore | **Arcziii** | In development |[Video](https://youtu.be/3QU1HVSydKM?t=26 )|
 | Matrix Storm 3D Screen Saver | **Aleksandar Vojnic** | [Download](https://aminet.net/util/blank/MatrixStorm.lha)||
-
-## Running / Announced Ports
-
-The following projects have been reported as running, with releases announced or pending confirmation.
-
-| Game / Project | Developer / Port Author | Information | Video/Picture |
-|---|---|---|---|
-| GLHexen II | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) | [Video](https://www.youtube.com/watch?v=8O8ekpfQZ54) |
 
 ## Work in Progress
 
@@ -53,8 +45,11 @@ The following projects have been reported as running, with releases announced or
 | Planet of Death (POD) | **Arcziii** | In development |[Video](https://www.youtube.com/watch?v=7nw6DIjlq5g&t=5s) |
 | Vice City | **MaryooshK** | In development |[Video](https://youtu.be/i_kLYvxuXxU)|
 | Another Highend Game | **MaryooshK** | In development ||
-| Pinball Fantasies Encore | **Arcziii** | In development |[Video](https://youtu.be/3QU1HVSydKM?t=26 )|
+| Doom3 (only ogles2, not MiniGL, so Pi4/QuarkTexNG-only) | **R-Typer** | In development |[Video](youtube.com/watch?v=tmEHHj5Y61s&time_continue=133&source_ve_path=NzY3NTg&embeds_referring_euri=https%3A%2F%2Fdiscord.com%2F)|
+| Silent Hill |**Kymon Zonias and Steffen Haeuser**|||
 | AmiCura3D (3D Printing Software) | **Kymon Zonias** | In development ||
+| GLHexen II | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) | [Video](https://www.youtube.com/watch?v=8O8ekpfQZ54) |
+
 
 ## MiniGL Downloads
 
