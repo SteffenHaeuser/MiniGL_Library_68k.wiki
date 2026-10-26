@@ -33,7 +33,6 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | FPSE PlayStation Emulator | **Arcziii** | [Download](https://github.com/arczi84/fpse-minigl-plugin/releases/tag/v0.1) |[Video](https://m.youtube.com/watch?v=1PriVjyYBuM&t=103s&pp=2AFnkAIB&ra=m) |
 | Chasm the Rift |**Tomcio-Paluszek** | [Download](https://tomcio-paluszek.itch.io/amichasm) |[Video](https://youtu.be/vQ8KdPjV6dg)|
 | Pinball Fantasies Encore | **Arcziii** | In development |[Video](https://youtu.be/3QU1HVSydKM?t=26 )|
-| Lightwave RTG || | [Video](https://m.youtube.com/?ra=m&fbclid=IwVERDUAVMQ2hleHRuA2FlbQIxMQBwZG9mAWZkaWQWURDSiiuQ5zEYisqhiXZh0yxvV32v2nNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR5vFf8aXmg2v3tpZWaRzyWYEENfQXQzb5jl97zHFcYyRxjUxf5KSybLPqRU6g_aem_kX1yDFm6TJnx9l2RADKUeg)|
 | Matrix Storm 3D Screen Saver | **Aleksandar Vojnic** | [Download](https://aminet.net/util/blank/MatrixStorm.lha)||
 
 ## Work in Progress
@@ -48,6 +47,8 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Another Highend Game | **MaryooshK** | In development ||
 | Doom3 (only ogles2, not MiniGL, so Pi4/QuarkTexNG-only) | **R-Typer** | In development |[Video](https://youtube.com/watch?v=tmEHHj5Y61s&time_continue=133&source_ve_path=NzY3NTg&embeds_referring_euri=https%3A%2F%2Fdiscord.com%2F)|
 | Silent Hill |**Kymon Zonias and Steffen Haeuser**|||
+| Lightwave RTG || | [Video](https://m.youtube.com/?ra=m&fbclid=IwVERDUAVMQ2hleHRuA2FlbQIxMQBwZG9mAWZkaWQWURDSiiuQ5zEYisqhiXZh0yxvV32v2nNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR5vFf8aXmg2v3tpZWaRzyWYEENfQXQzb5jl97zHFcYyRxjUxf5KSybLPqRU6g_aem_kX1yDFm6TJnx9l2RADKUeg)|
+
 | AmiCura3D (3D Printing Software) | **Kymon Zonias** | In development ||
 | GLHexen II | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) | [Video](https://www.youtube.com/watch?v=8O8ekpfQZ54) |
 
