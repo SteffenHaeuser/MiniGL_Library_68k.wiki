@@ -47,8 +47,7 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Another Highend Game | **MaryooshK** | In development ||
 | Doom3 (only ogles2, not MiniGL, so Pi4/QuarkTexNG-only) | **R-Typer** | In development |[Video](https://youtube.com/watch?v=tmEHHj5Y61s&time_continue=133&source_ve_path=NzY3NTg&embeds_referring_euri=https%3A%2F%2Fdiscord.com%2F)|
 | Silent Hill |**Kymon Zonias and Steffen Haeuser**|||
-| Lightwave RTG || | [Video](https://m.youtube.com/?ra=m&fbclid=IwVERDUAVMQ2hleHRuA2FlbQIxMQBwZG9mAWZkaWQWURDSiiuQ5zEYisqhiXZh0yxvV32v2nNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR5vFf8aXmg2v3tpZWaRzyWYEENfQXQzb5jl97zHFcYyRxjUxf5KSybLPqRU6g_aem_kX1yDFm6TJnx9l2RADKUeg)|
-
+| Lightwave RTG || | [Video](https://youtu.be/E53XwMA-5gM?si=pJvHgqCldkb6bUUh)|
 | AmiCura3D (3D Printing Software) | **Kymon Zonias** | In development ||
 | GLHexen II | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) | [Video](https://www.youtube.com/watch?v=8O8ekpfQZ54) |
 
