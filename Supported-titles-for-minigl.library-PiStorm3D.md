@@ -51,6 +51,10 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Lightwave RTG || | [Video](https://youtu.be/E53XwMA-5gM?si=pJvHgqCldkb6bUUh)|
 | AmiCura3D (3D Printing Software) | **Kymon Zonias** | In development ||
 | Goldeneye 007| Serkan Dursun | In developmemt | [Video](https://www.youtube.com/watch?v=Gd3EW19G6Q8)
+| Colin McRae Rally|**MariooshK**|
+|||
+| Settlers3 | **TomekB** |
+|||
 | GLHexen II | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) | [Video](https://www.youtube.com/watch?v=8O8ekpfQZ54) |
 
 
