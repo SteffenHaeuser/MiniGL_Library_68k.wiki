@@ -34,7 +34,7 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Chasm the Rift |**Tomcio-Paluszek** | [Download](https://tomcio-paluszek.itch.io/amichasm) |[Video](https://youtu.be/vQ8KdPjV6dg)|
 | Pinball Fantasies Encore | **Arcziii** | In development |[Video](https://youtu.be/3QU1HVSydKM?t=26 )|
 | Matrix Storm 3D Screen Saver | **Aleksandar Vojnic** | [Download](https://aminet.net/util/blank/MatrixStorm.lha)||
-| Settlers3 | **TomekB** |[Download](https://tomcio-paluszek.itch.io/amiga-settlers-3)||[Video](https://youtu.be/RcYeR-dhKeE)|
+| Settlers3 | **TomekB** |[Download](https://tomcio-paluszek.itch.io/amiga-settlers-3)|[Video](https://youtu.be/RcYeR-dhKeE)|
 | World of Warcraft (only private Servers!!!) Beta!!! | **angree** | [Download](https://btc.frl/!AmiWoW)||
 | Descent: Freespace (using Warp3D Wrapper from Arczi or from Claude Schwarz)|**Hyperion Entertainment **||||
 
