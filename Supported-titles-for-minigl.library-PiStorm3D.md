@@ -34,6 +34,7 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Chasm the Rift |**Tomcio-Paluszek** | [Download](https://tomcio-paluszek.itch.io/amichasm) |[Video](https://youtu.be/vQ8KdPjV6dg)|
 | Pinball Fantasies Encore | **Arcziii** | In development |[Video](https://youtu.be/3QU1HVSydKM?t=26 )|
 | Matrix Storm 3D Screen Saver | **Aleksandar Vojnic** | [Download](https://aminet.net/util/blank/MatrixStorm.lha)||
+| Settlers3 | **TomekB** |[Download](https://tomcio-paluszek.itch.io/amiga-settlers-3)||[Video](https://youtu.be/RcYeR-dhKeE)|
 | World of Warcraft (only private Servers!!!) Beta!!! | **angree** | [Download](https://btc.frl/!AmiWoW)||
 | Descent: Freespace (using Warp3D Wrapper from Arczi or from Claude Schwarz)|**Hyperion Entertainment **||||
 
@@ -54,7 +55,6 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Colin McRae Rally|**MariooshK**||[Video](https://youtu.be/dApNoG0zfrE?is=1uN1J35n9KY38SYd)|
 | Medal of Honor (MoHa)|**Serkan Dursun**||[Video](https://www.youtube.com/watch?v=X1btLsYGCaw)|
 | Tombraider Remastered|**Arcziii**||[Video](https://youtu.be/QRMQ0Hx0B68)|
-| Settlers3 | **TomekB** |||[Video](https://youtu.be/RcYeR-dhKeE)|
 | GLHexen II | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) | [Video](https://www.youtube.com/watch?v=8O8ekpfQZ54) |
 
 
