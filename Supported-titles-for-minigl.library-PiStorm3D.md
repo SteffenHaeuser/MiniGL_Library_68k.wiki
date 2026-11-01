@@ -51,7 +51,7 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Lightwave RTG || | [Video](https://youtu.be/E53XwMA-5gM?si=pJvHgqCldkb6bUUh)|
 | AmiCura3D (3D Printing Software) | **Kymon Zonias** | In development ||
 | Goldeneye 007| Serkan Dursun | In developmemt | [Video](https://www.youtube.com/watch?v=Gd3EW19G6Q8)
-| Colin McRae Rally|**MariooshK**|||[Video](https://youtu.be/dApNoG0zfrE?is=1uN1J35n9KY38SYd)|
+| Colin McRae Rally|**MariooshK**||[Video](https://youtu.be/dApNoG0zfrE?is=1uN1J35n9KY38SYd)|
 | Medal of Honor (MoHa)|**Serkan Dursun**||[Video](https://www.youtube.com/watch?v=X1btLsYGCaw)|
 | Tombraider Remastered|**Arcziii**||[Video](https://youtu.be/QRMQ0Hx0B68)|
 | Settlers3 | **TomekB** |||[Video](https://youtu.be/RcYeR-dhKeE)|
