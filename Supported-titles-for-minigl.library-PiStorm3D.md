@@ -56,6 +56,7 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Colin McRae Rally|**MariooshK**||[Video](https://youtu.be/dApNoG0zfrE?is=1uN1J35n9KY38SYd)|
 | Medal of Honor (MoHa)|**Serkan Dursun**||[Video](https://www.youtube.com/watch?v=X1btLsYGCaw)|
 | Tombraider Remastered|**Arcziii**||[Video](https://youtu.be/QRMQ0Hx0B68)|
+| Halflife 1|**Roman Krasniewski**|In development|[Video](https://www.facebook.com/100000906789855/videos/pcb.1812202036574807/2139780480231613?__cft__[0]=AZiYc1mrl-x0kTTWL5rGub78qvdkqGZZJe23pWQTGOvA036tVHfk_KwvTuh_W-m8NOthlK3V8dhmxBWhD5sQd8Ome7CMZip1vnvd-ffYfA35ZNyFK2H1_qQCzHUrRnoo1QOmbBqapw4GMkFwg164KVmWm22oBUS19x_SqhVnbqk5VdWWLEeUF7kW3bV8NXOE&__tn__=*b0H-R)|
 | GLHexen II | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) | [Video](https://www.youtube.com/watch?v=8O8ekpfQZ54) |
 
 
