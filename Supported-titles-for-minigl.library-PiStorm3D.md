@@ -38,6 +38,7 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | World of Warcraft (only private Servers!!!) Beta!!! | **angree** | [Download](https://btc.frl/!AmiWoW)||
 | Descent: Freespace (using Warp3D Wrapper from Arczi or from Claude Schwarz)|**Hyperion Entertainment **||||
 | Slop Pool|**TomekB**|[Download](https://tomcio-paluszek.itch.io/slop-pool/purchase)||
+| AmigaOpenGolf|**TomekB**|[Download](https://tomcio-paluszek.itch.io/amigaopengolf/purchase)||
 
 ## Work in Progress
 
