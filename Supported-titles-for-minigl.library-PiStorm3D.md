@@ -52,7 +52,7 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Planet of Death (POD) | **Arcziii** | In development |[Video](https://www.youtube.com/watch?v=7nw6DIjlq5g&t=5s) |
 | Vice City | **MaryooshK** | In development |[Video](https://youtu.be/i_kLYvxuXxU)|
 | Silent Hill |**Kymon Zonias and Steffen Haeuser**|||
-| Amiga Viper Racing |**TomekB**|[Video](https://www.youtube.com/watch?v=c1GVswLbgo0)||
+| Amiga Viper Racing ||**TomekB**|[Video](https://www.youtube.com/watch?v=c1GVswLbgo0)|
 | Lightwave RTG || | [Video](https://youtu.be/E53XwMA-5gM?si=pJvHgqCldkb6bUUh)|
 | AmiCura3D (3D Printing Software) | **Kymon Zonias** | In development ||
 | Goldeneye 007| Serkan Dursun | In developmemt | [Video](https://www.youtube.com/watch?v=Gd3EW19G6Q8)
