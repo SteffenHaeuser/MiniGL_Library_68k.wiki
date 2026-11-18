@@ -18,6 +18,7 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Game / Engine | Developer / Port Author | Download / Information | Video |
 |---|---|---|---|
 | Carmageddon | **Arcziii**, with endian fixes by BSzili and audio work by BeWorld | [Download](https://arcziii.itch.io/carmageddon-68k) | [Video](https://www.youtube.com/channel/UC9dLTxf7o4S2eXpG_33dzmA) |
+| Wipeout 2097 | **Arcziii*** |[Download](https://arcziii.itch.io/wipeout-2097)|[Video](https://www.youtube.com/watch?v=v5XV3qf4gbM)|
 | Doom 64 (Doom 64 EX+) | **Arcziii** | [Download](https://arcziii.itch.io/doom64) | [Video](https://www.youtube.com/watch?v=lXm3Stem4RA) |
 | Doom3 (only Ogles2) | **R-Typer** |[Download](https://github.com/ladislawv/doom3-amiga/releases)|[Video](https://youtube.com/watch?v=tmEHHj5Y61s&time_continue=133&source_ve_path=NzY3NTg&embeds_referring_euri=https%3A%2F%2Fdiscord.com%2F)|
 | Heretic II | **Hyperion Entertainment, implemented by Steffen Haeuser** | [Hyperion Entertainment](https://www.hyperion-entertainment.com/) | [Video](https://www.youtube.com/watch?v=lKIRONu-X40)|
@@ -49,7 +50,6 @@ This list is based on the [Amiga-News report of 8 October 2026](https://www.amig
 | Sin | **Hyperion, implemented by Steffen Haeuser** | In development | |
 | Need for Speed III | **Arcziii** | In development |[Video](https://www.youtube.com/watch?v=8geolmOQpWY) |
 | Planet of Death (POD) | **Arcziii** | In development |[Video](https://www.youtube.com/watch?v=7nw6DIjlq5g&t=5s) |
-| Wipeout 2097 | **Arcziii*** ||[Video](https://www.youtube.com/watch?v=v5XV3qf4gbM)|
 | Vice City | **MaryooshK** | In development |[Video](https://youtu.be/i_kLYvxuXxU)|
 | Silent Hill |**Kymon Zonias and Steffen Haeuser**|||
 | Lightwave RTG || | [Video](https://youtu.be/E53XwMA-5gM?si=pJvHgqCldkb6bUUh)|
