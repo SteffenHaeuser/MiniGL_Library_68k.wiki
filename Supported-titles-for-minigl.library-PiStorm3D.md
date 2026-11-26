@@ -53,7 +53,6 @@ Please note that some of these titles might be in legally gray or dark area. I a
 | Sin | **Hyperion, implemented by Steffen Haeuser** | In development | |
 | Planet of Death (POD) | **Arcziii** | In development |[Video](https://www.youtube.com/watch?v=7nw6DIjlq5g&t=5s) |
 | Vice City | **MaryooshK** | In development |[Video](https://youtu.be/i_kLYvxuXxU)|
-| Silent Hill |**Kymon Zonias**|||
 | Amiga Viper Racing |**TomekB**||[Video](https://www.youtube.com/watch?v=c1GVswLbgo0)|
 | Lightwave RTG || | [Video](https://youtu.be/E53XwMA-5gM?si=pJvHgqCldkb6bUUh)|
 | AmiCura3D (3D Printing Software) | **Kymon Zonias** | In development ||
