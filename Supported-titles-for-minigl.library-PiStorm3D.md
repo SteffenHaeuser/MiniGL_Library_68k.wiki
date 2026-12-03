@@ -25,7 +25,7 @@ Please note that some of these titles might be in legally gray or dark area. I a
 | Doom 64 (Doom 64 EX+) | **Arcziii** | [Download](https://arcziii.itch.io/doom64) | [Video](https://www.youtube.com/watch?v=lXm3Stem4RA) |
 | Doom3 (only Ogles2) | **R-Typer** |[Download](https://github.com/ladislawv/doom3-amiga/releases)|[Video](https://youtube.com/watch?v=tmEHHj5Y61s&time_continue=133&source_ve_path=NzY3NTg&embeds_referring_euri=https%3A%2F%2Fdiscord.com%2F)|
 | Heretic II | **Hyperion Entertainment, implemented by Steffen Haeuser** | [Hyperion Entertainment](https://www.hyperion-entertainment.com/) | [Video](https://www.youtube.com/watch?v=lKIRONu-X40)|
-| Vice City | **MaryooshK** | [Download](https://github.com/mariuszk911/reVC/releases/download/v0.9.2/reVC-amigaos-0.9.2.lha) |[Video](https://youtu.be/i_kLYvxuXxU)|
+| Vice City (reVC)| **MaryooshK** | [Download](https://github.com/mariuszk911/reVC/releases/download/v0.9.2/reVC-amigaos-0.9.2.lha) |[Video](https://youtu.be/i_kLYvxuXxU)|
 | Jazz Jackrabbit 2 (Jazz² Resurrection) | **Arcziii** | [Download](https://arcziii.itch.io/jazzjack-rabbit-2) | [Video](https://youtu.be/1YtRMcZKyX8) |
 | OpenLara (Tomb Raider) | **Arcziii** | [Download]( https://arcziii.itch.io/tomb-raider) | [Video](https://www.youtube.com/watch?v=2uuWBuP1zlE&t=16s)|
 | Quake | **Steffen Haeuser and Dennis Boon** | [Aminet](https://aminet.net/package/game/shoot/MiniGL_Library_Quake1) | |
