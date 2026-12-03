@@ -38,6 +38,7 @@ Please note that some of these titles might be in legally gray or dark area. I a
 | FPSE PlayStation Emulator | **Arcziii** | [Download](https://github.com/arczi84/fpse-minigl-plugin/releases/tag/v0.1) |[Video](https://m.youtube.com/watch?v=1PriVjyYBuM&t=103s&pp=2AFnkAIB&ra=m) |
 | Chasm the Rift |**Tomcio-Paluszek** | [Download](https://tomcio-paluszek.itch.io/amichasm) |[Video](https://youtu.be/vQ8KdPjV6dg)|
 | Pinball Fantasies Encore (ogles2 only, no Pi3)| **Arcziii** | [Download](https://arcziii.itch.io/pinball-fantasies-encore) |[Video](https://youtu.be/3QU1HVSydKM?t=26 )|
+| Colin McRae Rally|**MariooshK**|[Download](https://github.com/mariuszk911/OpenCMR2/releases/download/v0.9.4/OpenCMR2-amiga-0.9.4.lha)|[Video](https://youtu.be/dApNoG0zfrE?is=1uN1J35n9KY38SYd)|
 | Matrix Storm 3D Screen Saver | **Aleksandar Vojnic** | [Download](https://aminet.net/util/blank/MatrixStorm.lha)||
 | Settlers3 | **TomekB** |[Download](https://tomcio-paluszek.itch.io/amiga-settlers-3)|[Video](https://youtu.be/RcYeR-dhKeE)|
 | World of Warcraft (only private Servers!!!) Beta!!! | **angree** | [Download](https://btc.frl/!AmiWoW)||
@@ -57,7 +58,6 @@ Please note that some of these titles might be in legally gray or dark area. I a
 | Lightwave RTG || | [Video](https://youtu.be/E53XwMA-5gM?si=pJvHgqCldkb6bUUh)|
 | AmiCura3D (3D Printing Software) | **Kymon Zonias** | In development ||
 | Goldeneye 007| Serkan Dursun | In developmemt | [Video](https://www.youtube.com/watch?v=Gd3EW19G6Q8)
-| Colin McRae Rally|**MariooshK**||[Video](https://youtu.be/dApNoG0zfrE?is=1uN1J35n9KY38SYd)|
 | Medal of Honor (MoHa)|**Serkan Dursun**||[Video](https://www.youtube.com/watch?v=X1btLsYGCaw)|
 | Tombraider Remastered|**Arcziii**||[Video](https://youtu.be/QRMQ0Hx0B68)|
 | Halflife 1|**Roman Krasniewski**|In development|[Video](https://www.facebook.com/100000906789855/videos/pcb.1812202036574807/2139780480231613?__cft__[0]=AZiYc1mrl-x0kTTWL5rGub78qvdkqGZZJe23pWQTGOvA036tVHfk_KwvTuh_W-m8NOthlK3V8dhmxBWhD5sQd8Ome7CMZip1vnvd-ffYfA35ZNyFK2H1_qQCzHUrRnoo1QOmbBqapw4GMkFwg164KVmWm22oBUS19x_SqhVnbqk5VdWWLEeUF7kW3bV8NXOE&__tn__=*b0H-R)|
