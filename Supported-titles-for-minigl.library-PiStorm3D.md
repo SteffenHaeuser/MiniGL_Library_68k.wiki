@@ -32,6 +32,7 @@ Please note that some of these titles might be in legally gray or dark area. I a
 | Quake II | **Steffen Haeuser and Dennis Boon** | [Amiga Shop](https://www.amiga-shop.net/Amiga-Software/Amiga-Spiele/Quake-2-fuer-AmigaOS-3-Download-Version::1363.html) | [Video](https://www.youtube.com/watch?v=bICJ6K2TAUU)|
 | Quake III Arena | **Steffen Haeuser and Dennis Boon** | [Aminet](https://aminet.net/game/shoot/MiniGL_Library_Quake3.lha) | |
 | Return to Castle Wolfenstein | **Serkan Dursun** | [Aminet](https://aminet.net/package/game/shoot/RTCW_Pistorm) |[Video](https://www.youtube.com/watch?v=YvGR5fOyP1M) |
+| Tombraider Remastered|**Arcziii**|[Download](https://arcziii.itch.io/tomb-raider)|[Video](https://youtu.be/QRMQ0Hx0B68)|
 | Star Wars Jedi Knight II: Jedi Outcast | **Serkan Dursun** | [Download](https://aminet.net/game/shoot/JediOutcast_Minigl.lha) | [Video](https://www.youtube.com/watch?v=gxT93XFAyik)|
 | Unreal | **Arcziii** | [Download](https://arcziii.itch.io/unreal-68k) | [Video](https://www.youtube.com/watch?v=0aqMB9jg_U0)|
 | Hurrican | **Serkan Dursun** | [Download](https://aminet.net/game/shoot/Hurrican_Minigl.lha) | [Video](https://www.youtube.com/watch?v=4WfokAfogso) |
@@ -59,7 +60,6 @@ Please note that some of these titles might be in legally gray or dark area. I a
 | AmiCura3D (3D Printing Software) | **Kymon Zonias** | In development ||
 | Goldeneye 007| Serkan Dursun | In developmemt | [Video](https://www.youtube.com/watch?v=Gd3EW19G6Q8)
 | Medal of Honor (MoHa)|**Serkan Dursun**||[Video](https://www.youtube.com/watch?v=X1btLsYGCaw)|
-| Tombraider Remastered|**Arcziii**||[Video](https://youtu.be/QRMQ0Hx0B68)|
 | Halflife 1|**Roman Krasniewski**|In development|[Video](https://www.facebook.com/100000906789855/videos/pcb.1812202036574807/2139780480231613?__cft__[0]=AZiYc1mrl-x0kTTWL5rGub78qvdkqGZZJe23pWQTGOvA036tVHfk_KwvTuh_W-m8NOthlK3V8dhmxBWhD5sQd8Ome7CMZip1vnvd-ffYfA35ZNyFK2H1_qQCzHUrRnoo1QOmbBqapw4GMkFwg164KVmWm22oBUS19x_SqhVnbqk5VdWWLEeUF7kW3bV8NXOE&__tn__=*b0H-R)|
 | Diablo 2 | **Nkko** ||[Video](https://cdn.discordapp.com/attachments/1558108623740080299/1567312642153119814/VID_20261104_0051512.mp4?ex=6aebb925&is=6aea67a5&hm=f3f5f3ed66dfe780a8cdfefd69161265c5d289925caf01df807e3417aa786a15&)|
 | GLHexen II | **Arcziii** | [Announcement](https://www.amiga-news.de/de/news/AN-2026-10-00035-DE.html) | [Video](https://www.youtube.com/watch?v=8O8ekpfQZ54) |
