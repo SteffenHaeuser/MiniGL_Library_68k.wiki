@@ -25,6 +25,7 @@ Please note that some of these titles might be in legally gray or dark area. I a
 | Doom 64 (Doom 64 EX+) | **Arcziii** | [Download](https://arcziii.itch.io/doom64) | [Video](https://www.youtube.com/watch?v=lXm3Stem4RA) |
 | Doom3 (only Ogles2) | **R-Typer** |[Download](https://github.com/ladislawv/doom3-amiga/releases)|[Video](https://youtube.com/watch?v=tmEHHj5Y61s&time_continue=133&source_ve_path=NzY3NTg&embeds_referring_euri=https%3A%2F%2Fdiscord.com%2F)|
 | Heretic II | **Hyperion Entertainment, implemented by Steffen Haeuser** | [Hyperion Entertainment](https://www.hyperion-entertainment.com/) | [Video](https://www.youtube.com/watch?v=lKIRONu-X40)|
+| Vice City | **MaryooshK** | [Download](https://github.com/mariuszk911/reVC/releases/download/v0.9.2/reVC-amigaos-0.9.2.lha) |[Video](https://youtu.be/i_kLYvxuXxU)|
 | Jazz Jackrabbit 2 (Jazz² Resurrection) | **Arcziii** | [Download](https://arcziii.itch.io/jazzjack-rabbit-2) | [Video](https://youtu.be/1YtRMcZKyX8) |
 | OpenLara (Tomb Raider) | **Arcziii** | [Download]( https://arcziii.itch.io/tomb-raider) | [Video](https://www.youtube.com/watch?v=2uuWBuP1zlE&t=16s)|
 | Quake | **Steffen Haeuser and Dennis Boon** | [Aminet](https://aminet.net/package/game/shoot/MiniGL_Library_Quake1) | |
@@ -38,7 +39,7 @@ Please note that some of these titles might be in legally gray or dark area. I a
 | FPSE PlayStation Emulator | **Arcziii** | [Download](https://github.com/arczi84/fpse-minigl-plugin/releases/tag/v0.1) |[Video](https://m.youtube.com/watch?v=1PriVjyYBuM&t=103s&pp=2AFnkAIB&ra=m) |
 | Chasm the Rift |**Tomcio-Paluszek** | [Download](https://tomcio-paluszek.itch.io/amichasm) |[Video](https://youtu.be/vQ8KdPjV6dg)|
 | Pinball Fantasies Encore (ogles2 only, no Pi3)| **Arcziii** | [Download](https://arcziii.itch.io/pinball-fantasies-encore) |[Video](https://youtu.be/3QU1HVSydKM?t=26 )|
-| Colin McRae Rally|**MariooshK**|[Download](https://github.com/mariuszk911/OpenCMR2/releases/download/v0.9.4/OpenCMR2-amiga-0.9.4.lha)|[Video](https://youtu.be/dApNoG0zfrE?is=1uN1J35n9KY38SYd)|
+| Colin McRae Rally 2 (OpenCMR2)|**MariooshK**|[Download](https://github.com/mariuszk911/OpenCMR2/releases/download/v0.9.4/OpenCMR2-amiga-0.9.4.lha)|[Video](https://youtu.be/dApNoG0zfrE?is=1uN1J35n9KY38SYd)|
 | Matrix Storm 3D Screen Saver | **Aleksandar Vojnic** | [Download](https://aminet.net/util/blank/MatrixStorm.lha)||
 | Settlers3 | **TomekB** |[Download](https://tomcio-paluszek.itch.io/amiga-settlers-3)|[Video](https://youtu.be/RcYeR-dhKeE)|
 | World of Warcraft (only private Servers!!!) Beta!!! | **angree** | [Download](https://btc.frl/!AmiWoW)||
@@ -53,7 +54,6 @@ Please note that some of these titles might be in legally gray or dark area. I a
 | Serious Sam | **Steffen Haeuser** | In development | |
 | Sin | **Hyperion, implemented by Steffen Haeuser** | In development | |
 | Planet of Death (POD) | **Arcziii** | In development |[Video](https://www.youtube.com/watch?v=7nw6DIjlq5g&t=5s) |
-| Vice City | **MaryooshK** | In development |[Video](https://youtu.be/i_kLYvxuXxU)|
 | Amiga Viper Racing |**TomekB**||[Video](https://www.youtube.com/watch?v=c1GVswLbgo0)|
 | Lightwave RTG || | [Video](https://youtu.be/E53XwMA-5gM?si=pJvHgqCldkb6bUUh)|
 | AmiCura3D (3D Printing Software) | **Kymon Zonias** | In development ||
