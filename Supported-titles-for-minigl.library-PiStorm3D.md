@@ -52,6 +52,7 @@ Please note that some of these titles might be in legally gray or dark area. I a
 
 | Project | Developer | Status | Video/Picture |
 |---|---|---|---|
+| RetroArch | **Steffen Haeuser** | In development | |
 | Serious Sam | **Steffen Haeuser** | In development | |
 | Sin | **Hyperion, implemented by Steffen Haeuser** | In development | |
 | Planet of Death (POD) | **Arcziii** | In development |[Video](https://www.youtube.com/watch?v=7nw6DIjlq5g&t=5s) |
